@@ -11,11 +11,11 @@
  */
 class Solution {
 public:
-    bool DFS(TreeNode* node, int& depth){
+    bool checkBalanced(TreeNode* node, int& depth){
         if(node == nullptr) return true;
         int l_depth = 0, r_depth = 0;
-        if (!DFS(node -> left, l_depth)) return false;
-        if (!DFS(node -> right, r_depth)) return false;
+        if (!checkBalanced(node -> left, l_depth)) return false;
+        if (!checkBalanced(node -> right, r_depth)) return false;
         if(abs(l_depth - r_depth) >= 2) return false;
         depth = max(l_depth, r_depth) + 1;
         return true;
@@ -24,6 +24,6 @@ public:
     bool isBalanced(TreeNode* root) {
         if(root == nullptr) return true;
         int depth = 0;
-        return DFS(root, depth);
+        return checkBalanced(root, depth);
     }
 };
