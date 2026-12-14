@@ -165,6 +165,8 @@
    https://leetcode.com/problems/maximum-depth-of-binary-tree/description/
 2. (872) Leaf-Similar Trees\
    https://leetcode.com/problems/leaf-similar-trees/description/
+3. (110) Balanced Binary Tree\
+   https://leetcode.com/problems/balanced-binary-tree/description/
 
 ### Medium
 1. (437) Path Sum III\
