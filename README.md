@@ -171,6 +171,8 @@
    https://leetcode.com/problems/minimum-depth-of-binary-tree/description/
 5. (112) Path Sum\
    https://leetcode.com/problems/path-sum/description/
+6. (113) Path Sum II\
+   https://leetcode.com/problems/path-sum-ii/description/
 
 ### Medium
 1. (437) Path Sum III\
