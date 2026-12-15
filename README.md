@@ -167,6 +167,8 @@
    https://leetcode.com/problems/leaf-similar-trees/description/
 3. (110) Balanced Binary Tree\
    https://leetcode.com/problems/balanced-binary-tree/description/
+4. (112) Path Sum\
+   https://leetcode.com/problems/path-sum/submissions/2217409435/
 
 ### Medium
 1. (437) Path Sum III\
