@@ -13,6 +13,7 @@ class Solution {
 public:
     void flatten(TreeNode* root) {
         if(root == nullptr) return;
+        if(root->left == nullptr && root->right == nullptr) return;
         stack<TreeNode*> st;
         if(root->right) st.push(root->right);
         if(root->left) st.push(root->left);
