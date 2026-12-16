@@ -11,22 +11,14 @@
  */
 class Solution {
 public:
+TreeNode* prev = nullptr;
     void flatten(TreeNode* root) {
         if(root == nullptr) return;
-        if(root->left == nullptr && root->right == nullptr) return;
-        stack<TreeNode*> st;
-        if(root->right) st.push(root->right);
-        if(root->left) st.push(root->left);
-        TreeNode* last = root;
-        while(!st.empty()){
-            TreeNode* cur = st.top();
-            st.pop();
-            last->left = nullptr;
-            last->right = cur;
-            if(cur->right) st.push(cur->right);
-            if(cur->left) st.push(cur->left);
-            last = cur;
-        }
-        
+        flatten(root->right);
+        flatten(root->left);
+        root->right = prev;
+        root->left = nullptr;
+        prev = root;
+        return;
     }
 };
