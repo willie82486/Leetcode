@@ -171,15 +171,17 @@
    https://leetcode.com/problems/minimum-depth-of-binary-tree/description/
 5. (112) Path Sum\
    https://leetcode.com/problems/path-sum/description/
-6. (113) Path Sum II\
-   https://leetcode.com/problems/path-sum-ii/description/
+
 
 ### Medium
 1. (437) Path Sum III\
    https://leetcode.com/problems/path-sum-iii/description/
 2. (1372) Longest ZigZag Path in a Binary Tree\
    https://leetcode.com/problems/longest-zigzag-path-in-a-binary-tree/description/
-
+3. (113) Path Sum II\
+   https://leetcode.com/problems/path-sum-ii/description/
+4. (114) Flatten Binary Tree to Linked List\
+   https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/
 ### Hard
 
 
