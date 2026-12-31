@@ -1,6 +1,9 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
+        if (nums.size() <= 2){
+            return nums.size();
+        }
         int k = 0;
         int dupCnt = 0;
         int curVal = -10001;
