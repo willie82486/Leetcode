@@ -1,9 +1,12 @@
-int cmpf(const void* a, const void* b){
-    int x = *(int*)a, y = *(int*)b;
-    return (x > y) - (x < y);
-}
-
 int majorityElement(int* nums, int numsSize) {
-    qsort(nums, numsSize, sizeof(int), cmpf);
-    return nums[numsSize / 2];
+    int cnt  = 0;
+    int candidate = 0;
+    for(int i = 0; i < numsSize; i++){
+        if(!cnt){
+            candidate = nums[i];
+        }
+        cnt += (nums[i] == candidate) ? 1 : -1;
+    }
+
+    return candidate;
 }
