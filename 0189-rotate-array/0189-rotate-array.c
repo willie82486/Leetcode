@@ -13,14 +13,13 @@ void rotate(int* nums, int numsSize, int k) {
     if(k == 0) return;
 
     int iter = numsSize;
-    int loopCnt = numsSize;
-    if(gcd(numsSize, k) != 1) loopCnt = numsSize / gcd(numsSize, k);
+    int loopCnt = numsSize / gcd(numsSize, k);
     int i = 1;
     int idx1 = 0, idx2;
     int curVal = nums[0];
     int nextVal;
     while(iter--){
-        idx2 = (idx1 + k) % numsSize;
+        idx2 = (idx1 + k) < numsSize ? (idx1 + k) : (idx1 + k) - numsSize;
         if(i == loopCnt){
             nums[idx2] = curVal;
             ++idx2;
