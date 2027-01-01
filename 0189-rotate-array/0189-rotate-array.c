@@ -15,6 +15,7 @@ void rotate(int* nums, int numsSize, int k) {
     if(k == 0 || numsSize == 0) return;
     k %= numsSize;
     if(k == 0) return;
+    
     int iter = numsSize;
     int loopCnt = numsSize;
     if(gcd(numsSize, k) != 1) loopCnt = lcm(numsSize, k) / k;
