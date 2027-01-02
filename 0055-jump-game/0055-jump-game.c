@@ -1,21 +1,14 @@
 bool canJump(int* nums, int numsSize) {
     if(numsSize == 1) return true;
+    int lastCanJumpPosition = numsSize - 1;
     for(int i = numsSize - 2; i >= 0; i--){
-        if(i + nums[i] >= numsSize - 1){
+        if(i + nums[i] >= lastCanJumpPosition){
             nums[i] = 1;
+            lastCanJumpPosition = i;
         }
         else{
-            bool canJumpFlag = false;
-            for(int j = i + 1; j <= i + nums[i]; j++){
-                if(nums[j] == 1){
-                    canJumpFlag = true;
-                    break;
-                }
-            }
-            if(canJumpFlag) nums[i] = 1;
-            else nums[i] = 0;
+            nums[i] = 0;
         }
-
     }
     if(nums[0] == 1) return true;
     return false;
