@@ -1,5 +1,5 @@
 bool isPalindrome(char* s) {
-    if(s == NULL) return true;
+    if(strlen(s) <= 1) return true;
     int front  = 0;
     int end = strlen(s) - 1;
     while(front < end){
